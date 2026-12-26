@@ -7,34 +7,36 @@ external-controller: 127.0.0.1:9090
 proxies:
 - name: node_1
   type: vless
-  server: aws12-4383.ir-learn.com
-  port: 443
-  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
   encryption: none
   flow: ''
-  tls: true
+  tls: false
   skip-cert-verify: true
   udp: true
-  sni: aws12-4383.ir-learn.com
 - name: node_2
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  sni: ip.sb
+- name: node_3
   type: vmess
-  server: 172.252.128.42
-  port: 11371
+  server: 151.242.20.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_3
-  type: trojan
-  server: 107.174.218.92
-  port: 8443
-  password: dHv013vydkcElOjBP24jhj
-  udp: true
-  skip-cert-verify: true
-  sni: 107.174.218.92
 - name: node_4
   type: vless
   server: www.getlucky.com
@@ -48,47 +50,38 @@ proxies:
   sni: vp60.cc.cd
 - name: node_5
   type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  server: 38.86.135.39
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
-  flow: ''
+  flow: xtls-rprx-vision
   tls: false
   skip-cert-verify: true
   udp: true
+  sni: cloudflare.com
 - name: node_6
   type: vless
-  server: 152.228.162.19
-  port: 80
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  server: 38.114.120.13
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
-  flow: ''
+  flow: xtls-rprx-vision
   tls: false
   skip-cert-verify: true
   udp: true
+  sni: cloudflare.com
 - name: node_7
   type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  server: 87.82.61.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
-  flow: ''
+  flow: xtls-rprx-vision
   tls: false
   skip-cert-verify: true
   udp: true
-  sni: ip.sb
+  sni: cloudflare.com
 - name: node_8
-  type: vmess
-  server: 64.204.147.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: node_9
   type: vmess
   server: 64.204.147.69
   port: 11371
@@ -99,21 +92,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_10
+- name: node_9
   type: vmess
-  server: 64.204.147.161
+  server: 82.153.62.44
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: '0'
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: node_11
-  type: vmess
-  server: 202.50.253.69
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -121,40 +103,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_12
+- name: node_10
   type: vless
-  server: quasarzone.com
+  server: 153.56.231.178
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   encryption: none
   flow: ''
-  tls: true
+  tls: false
   skip-cert-verify: true
   udp: true
-  sni: xx.jimobenpao.com
-- name: node_13
+  sni: 6d0d3ct.se5.h1clayd.shop
+- name: node_11
   type: vless
-  server: 91.98.98.152
-  port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+  server: 178.83.209.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_12
+  type: vless
+  server: 151.244.213.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
   flow: xtls-rprx-vision
   tls: false
   skip-cert-verify: true
   udp: true
-  sni: www.asus.com
-- name: node_14
-  type: vless
-  server: 104.21.84.217
-  port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: ws.holograms.media
-- name: node_15
+  sni: cloudflare.com
+- name: node_13
   type: vmess
   server: 151.244.213.6
   port: 11371
@@ -165,29 +146,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_16
+- name: node_14
   type: vmess
-  server: 151.244.213.24
-  port: 11371
+  server: 151.244.213.62
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+  alterId: '0'
   cipher: auto
   network: tcp
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_17
-  type: vless
-  server: 172.64.150.17
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: xx.jimobenpao.com
-- name: node_18
+- name: node_15
   type: vmess
   server: 151.244.213.33
   port: 11371
@@ -198,20 +168,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_19
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: '0'
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: node_20
+- name: node_16
   type: vless
-  server: 151.244.213.52
+  server: 151.244.213.43
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
@@ -220,6 +179,50 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: cloudflare.com
+- name: node_17
+  type: vless
+  server: 138.16.185.27
+  port: 443
+  uuid: Fluffy_VPN-31IiMnqX
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  sni: ya.ru
+- name: node_18
+  type: vless
+  server: 189.74.118.19
+  port: 443
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: api.visteno.site
+- name: node_19
+  type: vless
+  server: 172.64.150.17
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: xx.jimobenpao.com
+- name: node_20
+  type: vless
+  server: quasarzone.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: xx.jimobenpao.com
 - name: node_21
   type: vless
   server: 172.66.0.172
@@ -233,6 +236,17 @@ proxies:
   sni: xx.jimobenpao.com
 - name: node_22
   type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  sni: 6d0d3ct.se5.h1clayd.shop
+- name: node_23
+  type: vless
   server: 104.18.37.154
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -242,17 +256,6 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: xx.jimobenpao.com
-- name: node_23
-  type: vless
-  server: 151.244.213.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: false
-  skip-cert-verify: true
-  udp: true
-  sni: cloudflare.com
 - name: node_24
   type: vless
   server: 162.159.153.209
@@ -265,28 +268,16 @@ proxies:
   udp: true
   sni: xx.jimobenpao.com
 - name: node_25
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
+  type: vless
+  server: 89.40.166.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  flow: ''
+  tls: false
   skip-cert-verify: true
   udp: true
 - name: node_26
-  type: vless
-  server: icook.hk
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: xx.jimobenpao.com
-- name: node_27
   type: vless
   server: 104.21.70.21
   port: 8080
@@ -297,129 +288,7 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: xstack.mahanfixe.workers.dev
-- name: node_28
-  type: vless
-  server: www.garmin.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: xx.jimobenpao.com
-- name: node_29
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-- name: node_30
-  type: vless
-  server: aws52-f20e.ir-learn.com
-  port: 443
-  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_31
-  type: vless
-  server: www.hltv.org
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: xx.jimobenpao.com
-- name: node_32
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  skip-cert-verify: true
-  sni: jiangjc.pages.dev
-- name: node_33
-  type: vless
-  server: 62.210.91.2
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_34
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_35
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-  sni: ov-france1.09vpn.com
-- name: node_36
-  type: vless
-  server: 178.83.209.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_37
-  type: vless
-  server: daa92e0e9a3f276b529e6a07.excloud.fun
-  port: 25012
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: daa92e0e9a3f276b529e6a07.excloud.fun
-- name: node_38
-  type: vless
-  server: 82.118.16.187
-  port: 443
-  uuid: dc2259c4-388e-4285-ba18-df619b6672b6
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.cloudflare.com
-- name: node_39
-  type: vless
-  server: 189.74.118.19
-  port: 443
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: api.visteno.site
-- name: node_40
+- name: node_27
   type: vless
   server: 45.43.206.79
   port: 52014
@@ -430,19 +299,28 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: cloudflare.com
-- name: node_41
+- name: node_28
+  type: hysteria2
+  server: 66.90.116.144
+  port: 443
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  sni: 'app.streamru30.net#@OutlineReleasedKey #5'
+  skip-cert-verify: false
+  udp: true
+- name: node_29
   type: vless
-  server: sc-thenetherlands1.09vpn.com
-  port: 80
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  server: www.hltv.org
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   encryption: none
   flow: ''
-  tls: false
+  tls: true
   skip-cert-verify: true
   udp: true
-- name: node_42
+  sni: xx.jimobenpao.com
+- name: node_30
   type: vless
-  server: 62.210.91.10
+  server: 62.210.91.2
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   encryption: none
@@ -450,91 +328,101 @@ proxies:
   tls: false
   skip-cert-verify: true
   udp: true
-- name: node_43
+- name: node_31
   type: vless
-  server: 89.40.166.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: icook.hk
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: xx.jimobenpao.com
+- name: node_32
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   encryption: none
   flow: ''
   tls: false
   skip-cert-verify: true
   udp: true
-- name: node_44
+- name: node_33
   type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: 138-124-86-230.sslip.io
-- name: node_45
-  type: vless
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   encryption: none
   flow: ''
   tls: false
   skip-cert-verify: true
   udp: true
-  sni: c3c488t.de27.hopnode.icu
-- name: node_46
+  sni: ov-france1.09vpn.com
+- name: node_34
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+- name: node_35
   type: vless
-  server: 172.233.129.172
-  port: 443
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  sni: uae.unixzone.us
+- name: node_36
+  type: vless
+  server: daa92e0e9a3f276b529e6a07.excloud.fun
+  port: 25012
+  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   encryption: none
   flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: itunes.apple.com
-- name: node_47
-  type: hysteria2
-  server: 66.90.116.144
-  port: 443
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  sni: 'app.streamru30.net#@OutlineReleasedKey #3'
-  skip-cert-verify: false
-  udp: true
-- name: node_48
+  sni: daa92e0e9a3f276b529e6a07.excloud.fun
+- name: node_37
   type: vless
-  server: 212.2.34.190
+  server: www.garmin.com
   port: 443
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: 3f5607t.nl16.dunmore.icu
-- name: node_49
-  type: vless
-  server: 212.2.39.52
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   encryption: none
   flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: 8d3887t.nl25.h1clayd.shop
-- name: node_50
+  sni: xx.jimobenpao.com
+- name: node_38
   type: vless
-  server: 172.235.51.71
-  port: 443
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  server: austria3.tofreedom.ru
+  port: 8443
+  uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
   encryption: none
   flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: itunes.apple.com
-- name: node_51
+  sni: austria3.tofreedom.ru
+- name: node_39
+  type: vless
+  server: aws52-f20e.ir-learn.com
+  port: 443
+  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_40
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -545,18 +433,112 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: 95.174.68.188
-- name: node_52
-  type: vmess
-  server: 188.208.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+- name: node_41
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_42
+  type: vless
+  server: 172.233.129.172
+  port: 443
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  encryption: none
+  flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_53
+  sni: itunes.apple.com
+- name: node_43
+  type: vless
+  server: 85.90.197.220
+  port: 443
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.cloudflare.com
+- name: node_44
+  type: vless
+  server: 82.118.16.187
+  port: 443
+  uuid: dc2259c4-388e-4285-ba18-df619b6672b6
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.cloudflare.com
+- name: node_45
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: 138-124-86-230.sslip.io
+- name: node_46
+  type: vless
+  server: 62.210.91.10
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_47
+  type: vless
+  server: 172.235.51.71
+  port: 443
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: itunes.apple.com
+- name: node_48
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+- name: node_49
+  type: vless
+  server: 212.2.34.190
+  port: 443
+  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: 3f5607t.nl16.dunmore.icu
+- name: node_50
+  type: vless
+  server: 212.2.39.52
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: 8d3887t.nl25.h1clayd.shop
+- name: node_51
   type: trojan
   server: 159.69.25.32
   port: 2053
@@ -564,11 +546,33 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- name: node_52
+  type: vless
+  server: app.streamru19.net
+  port: 443
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: app.streamru19.net
+- name: node_53
+  type: vless
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: c3c488t.de27.hopnode.icu
 - name: node_54
   type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  server: 150.95.109.109
+  port: 2086
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
   encryption: none
   flow: ''
   tls: false
@@ -586,27 +590,13 @@ proxies:
   udp: true
   sni: itunes.apple.com
 - name: node_56
-  type: vless
-  server: cu.877774.xyz
+  type: trojan
+  server: 47.250.84.25
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
+  password: 5931134d1cde66bf83a54acdfebe7ab2
   udp: true
-  sni: xx.jimobenpao.com
+  skip-cert-verify: true
 - name: node_57
-  type: vless
-  server: 149.88.106.72
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_58
   type: vless
   server: 45.76.100.165
   port: 443
@@ -617,15 +607,7 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: itunes.apple.com
-- name: node_59
-  type: trojan
-  server: 38.106.19.247
-  port: 22301
-  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  udp: true
-  skip-cert-verify: true
-  sni: qwec35.sadmartini.com
-- name: node_60
+- name: node_58
   type: vless
   server: 139.162.91.137
   port: 443
@@ -636,178 +618,45 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: itunes.apple.com
+- name: node_59
+  type: vless
+  server: 172.235.50.209
+  port: 443
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: itunes.apple.com
+- name: node_60
+  type: vmess
+  server: 188.208.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  skip-cert-verify: true
+  udp: true
 - name: node_61
-  type: vless
-  server: 188.208.48.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: cloudflare.com
-- name: node_62
-  type: vless
-  server: 151.242.31.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: cloudflare.com
-- name: node_63
-  type: vless
-  server: 151.244.213.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: cloudflare.com
-- name: node_64
-  type: vless
-  server: us1.relaysurf.icu
-  port: 8443
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: us1.relaysurf.icu
-- name: node_65
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-  sni: aisplay.ais.co.th
-- name: node_66
-  type: vless
-  server: 151.244.213.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: cloudflare.com
-- name: node_67
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: node_68
   type: trojan
-  server: 47.250.84.25
+  server: 38.106.19.247
+  port: 22301
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  udp: true
+  skip-cert-verify: true
+  sni: qwec35.sadmartini.com
+- name: node_62
+  type: trojan
+  server: zhilegelian444.bpca2026.top
   port: 443
-  password: 5931134d1cde66bf83a54acdfebe7ab2
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   udp: true
   skip-cert-verify: true
-- name: node_69
-  type: vless
-  server: 150.95.109.109
-  port: 2086
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_70
-  type: vless
-  server: 191.223.39.79
-  port: 443
-  uuid: a406f62a-d043-4660-8ea2-4501462e8032
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.17173.com
-- name: node_71
-  type: vless
-  server: 64.204.147.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: cloudflare.com
-- name: node_72
-  type: vmess
-  server: 64.204.147.251
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: node_73
-  type: vmess
-  server: 64.204.147.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: node_74
-  type: vless
-  server: 140.174.60.5
-  port: 443
-  uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.cloudflare.com
-- name: node_75
-  type: vmess
-  server: 82.153.62.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: node_76
-  type: vless
-  server: 108.181.14.35
-  port: 443
-  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.cloudflare.com
-- name: node_77
+  sni: zhilegelian444.bpca2026.top
+- name: node_63
   type: vmess
   server: 91.124.168.6
   port: 11371
@@ -818,51 +667,149 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_78
+- name: node_64
   type: vless
-  server: 91.124.168.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: cloudflare.com
-- name: node_79
-  type: vless
-  server: foriran.captain-na.com
-  port: 49448
-  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  server: 45.63.127.213
+  port: 443
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   encryption: none
   flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: www.cloudflare.com
-- name: node_80
+  sni: itunes.apple.com
+- name: node_65
+  type: vless
+  server: 91.124.168.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: cloudflare.com
+- name: node_66
+  type: vless
+  server: 46.28.69.209
+  port: 443
+  uuid: f129b529-b45c-4c42-887f-9c311e157b5d
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.ubuntu.com
+- name: node_67
+  type: vless
+  server: 107.148.1.49
+  port: 443
+  uuid: 339189b1-fb91-471d-b868-04e26d5e6906
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.17173.com
+- name: node_68
+  type: vless
+  server: 181.215.18.22
+  port: 443
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.ubuntu.com
+- name: node_69
+  type: vless
+  server: 191.223.39.187
+  port: 443
+  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.17173.com
+- name: node_70
+  type: vless
+  server: cu.877774.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: xx.jimobenpao.com
+- name: node_71
+  type: vless
+  server: 172.81.96.32
+  port: 443
+  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.17173.com
+- name: node_72
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  sni: aisplay.ais.co.th
+- name: node_73
+  type: vless
+  server: 137.175.6.36
+  port: 443
+  uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.apple.com
+- name: node_74
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 42c5efc2-9479-49c3-8f4a-88855427cb0c
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_75
   type: vmess
-  server: 151.244.213.35
-  port: 1270
+  server: 188.208.49.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_81
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: '0'
-  cipher: auto
-  network: tcp
+- name: node_76
+  type: vless
+  server: 89.19.49.175
+  port: 443
+  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+  encryption: none
+  flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_82
+  sni: www.ubuntu.com
+- name: node_77
   type: vless
   server: 6eceedt.tr2.safetunn.shop
   port: 443
@@ -873,110 +820,165 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: 6eceedt.tr2.safetunn.shop
-- name: node_83
+- name: node_78
+  type: vless
+  server: 107.149.188.183
+  port: 443
+  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.17173.com
+- name: node_79
+  type: vless
+  server: 104.192.82.94
+  port: 443
+  uuid: 8313ab67-115b-4256-8fd4-211af22466e0
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.17173.com
+- name: node_80
+  type: vless
+  server: 130.94.36.68
+  port: 443
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.ubuntu.com
+- name: node_81
+  type: vless
+  server: 38.127.216.82
+  port: 443
+  uuid: 89900e62-0bb3-410e-991f-73001837294c
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.ubuntu.com
+- name: node_82
   type: vmess
-  server: 151.244.213.26
+  server: 64.204.147.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
   tls: true
   skip-cert-verify: true
   udp: true
+- name: node_83
+  type: vless
+  server: 72.11.145.148
+  port: 443
+  uuid: f9bd681c-8f9c-4043-acc5-c07422add23c
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
 - name: node_84
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-  sni: cdn.study.golangwikito.cfd
-- name: node_85
-  type: vless
-  server: r8.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-  sni: cdn.study.golangwikito.cfd
-- name: node_86
-  type: vless
-  server: es1.efv.me
-  port: 443
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  encryption: none
-  flow: ''
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: es1.efv.me
-- name: node_87
+- name: node_85
   type: vless
-  server: 217.119.143.9
+  server: 151.244.213.25
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
-  flow: xtls-rprx-vision-udp443
+  flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: true
   udp: true
   sni: cloudflare.com
-- name: node_88
-  type: vless
-  server: kx7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  encryption: none
-  flow: ''
-  tls: false
+- name: node_86
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
   skip-cert-verify: true
   udp: true
-  sni: cdn.study.golangwikito.cfd
-- name: node_89
+- name: node_87
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: node_88
   type: vless
-  server: bin.khirss.ir
-  port: 80
-  uuid: 0be2a8a5-4f28-4944-d196-799559e02469
+  server: 91.107.252.231
+  port: 443
+  uuid: 894bfb03-ccd6-46b8-bc62-42a081b3e539
   encryption: none
-  flow: ''
-  tls: false
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: cd6-46b8-b-de-d.pclients.de
+- name: node_89
+  type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
   skip-cert-verify: true
   udp: true
 - name: node_90
   type: vless
-  server: 5852aax.pl7.fernpath.top
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  server: 178.94.213.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
-  flow: ''
+  flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: 5852aax.pl7.fernpath.top
+  sni: cloudflare.com
 - name: node_91
-  type: vless
-  server: austria3.tofreedom.ru
-  port: 8443
-  uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
-  encryption: none
-  flow: ''
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: austria3.tofreedom.ru
 - name: node_92
   type: vmess
-  server: 151.242.20.26
+  server: 64.204.147.251
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
   tls: true
@@ -984,81 +986,80 @@ proxies:
   udp: true
 - name: node_93
   type: vless
-  server: 196.196.148.187
+  server: 152.53.33.156
   port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: 9056b54b-fee1-4c05-a7a2-bacfb296eb7a
   encryption: none
-  flow: xtls-rprx-vision
+  flow: ''
   tls: false
   skip-cert-verify: true
   udp: true
-  sni: 33999at.de22.hopnode.icu
 - name: node_94
+  type: vless
+  server: 135.126.85.18
+  port: 443
+  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: quill-harbor.cdn.cachefleet.com
+- name: node_95
   type: vmess
-  server: 38.114.120.97
+  server: 64.204.147.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: '0'
+  alterId: 0
   cipher: auto
   network: tcp
   tls: true
   skip-cert-verify: true
   udp: true
-- name: node_95
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.cloudflare.com
 - name: node_96
-  type: vless
-  server: 132.243.65.220
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  encryption: none
-  flow: ''
+  type: vmess
+  server: 64.204.147.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: ee3.relayhub.icu
 - name: node_97
   type: vless
-  server: ab9f61x.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  server: 64.204.147.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
-  flow: ''
-  tls: false
+  flow: xtls-rprx-vision
+  tls: true
   skip-cert-verify: true
   udp: true
-  sni: ab9f61x.de27.hopnode.icu
+  sni: cloudflare.com
 - name: node_98
   type: vless
-  server: 132.243.65.76
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  server: r8.pythonmakemigreat.wiki
+  port: 443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   encryption: none
   flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: ee2.relaysurf.icu
+  sni: cdn.study.golangwikito.cfd
 - name: node_99
   type: vless
-  server: 193.148.253.228
-  port: 443
-  uuid: bfa64ad8-5318-405f-a715-06d5b3479681
+  server: kx7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   encryption: none
   flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: mama7a.baklajann.ru
+  sni: cdn.study.golangwikito.cfd
 - name: node_100
   type: vless
   server: 132.243.65.36
@@ -1072,27 +1073,60 @@ proxies:
   sni: ee1.relayhub.icu
 - name: node_101
   type: vless
-  server: 195.123.213.218
-  port: 443
-  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: false
-  skip-cert-verify: true
-  udp: true
-  sni: www.cloudflare.com
-- name: node_102
-  type: vless
-  server: s.vnexshop.ir
-  port: 2087
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   encryption: none
   flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: s.vnexshop.ir
+  sni: cdn.study.golangwikito.cfd
+- name: node_102
+  type: vless
+  server: 132.243.65.76
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: ee2.relaysurf.icu
 - name: node_103
+  type: vless
+  server: 193.148.253.228
+  port: 443
+  uuid: bfa64ad8-5318-405f-a715-06d5b3479681
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: mama7a.baklajann.ru
+- name: node_104
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: node_105
+  type: vless
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: c2a3fcg.de27.hopnode.icu
+- name: node_106
   type: vless
   server: 83ba93671d.xorvia.ir
   port: 2091
@@ -1102,95 +1136,155 @@ proxies:
   tls: false
   skip-cert-verify: true
   udp: true
-- name: node_104
-  type: vless
-  server: static1.berluno.ir
-  port: 1155
-  uuid: 276bc563-7acd-4199-9e0b-d19a5ab14ba9
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-  sni: tgju.org
-- name: node_105
-  type: vless
-  server: app.streamru19.net
-  port: 443
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: app.streamru19.net
-- name: node_106
-  type: vless
-  server: 150.241.87.52
-  port: 443
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: pl.galacticworld.online
 - name: node_107
   type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  server: 201.24.113.15
+  port: 7443
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
   encryption: none
   flow: ''
-  tls: false
+  tls: true
   skip-cert-verify: true
   udp: true
-  sni: db66aft.ch1.h1clayd.click
+  sni: rockdash113.argonaft2.online
 - name: node_108
   type: vless
-  server: 164.5.225.111
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  server: 144.31.174.188
+  port: 17443
+  uuid: cbc642b4-1b87-4eab-aa3b-79ac296483ff
   encryption: none
-  flow: xtls-rprx-vision
-  tls: false
+  flow: ''
+  tls: true
   skip-cert-verify: true
   udp: true
-  sni: 6eceedt.tr2.safetunn.shop
+  sni: www.samsung.com
 - name: node_109
   type: vless
-  server: 19636dx.pl15.hollins.pics
+  server: es1.efv.me
   port: 443
-  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   encryption: none
   flow: ''
-  tls: false
+  tls: true
   skip-cert-verify: true
   udp: true
-  sni: 19636dx.pl15.hollins.pics
+  sni: es1.efv.me
 - name: node_110
   type: vless
-  server: 84.235.244.108
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  server: 192.9.228.125
+  port: 8443
+  uuid: a71a3430-f22e-4317-b0c8-6dadf2b2c9e4
   encryption: none
   flow: ''
   tls: false
   skip-cert-verify: true
   udp: true
-  sni: uae.unixzone.us
 - name: node_111
   type: vless
-  server: 6d0d3ct.se5.h1clayd.shop
+  server: 104.18.99.69
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: xx.jimobenpao.com
+- name: node_112
+  type: vless
+  server: 209.141.46.247
+  port: 8443
+  uuid: 9b5d497d-06fd-4a0a-b4de-650d1a21e384
   encryption: none
   flow: ''
   tls: false
   skip-cert-verify: true
   udp: true
-  sni: 6d0d3ct.se5.h1clayd.shop
-- name: node_112
+- name: node_113
+  type: vless
+  server: 138.2.100.146
+  port: 8443
+  uuid: 4e45bb9e-df5c-430d-8204-d43b12ae528a
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_114
+  type: vless
+  server: 192.9.150.46
+  port: 443
+  uuid: ac1b5675-ee9a-4501-82e9-49f1944d7aa0
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_115
+  type: vless
+  server: 158.178.233.216
+  port: 443
+  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_116
+  type: vless
+  server: 3642abt.pl4.fernpath.top
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: 3642abt.pl4.fernpath.top
+- name: node_117
+  type: vless
+  server: 172.67.67.89
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: xx.jimobenpao.com
+- name: node_118
+  type: vless
+  server: 45.61.188.158
+  port: 8443
+  uuid: 609a5fff-733e-4ceb-b8c5-fb5b6da89382
+  encryption: none
+  flow: ''
+  tls: false
+  skip-cert-verify: true
+  udp: true
+- name: node_119
+  type: vless
+  server: 191.223.39.79
+  port: 443
+  uuid: a406f62a-d043-4660-8ea2-4501462e8032
+  encryption: none
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.17173.com
+- name: node_120
+  type: vless
+  server: 140.174.60.5
+  port: 443
+  uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
+  encryption: none
+  flow: ''
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  sni: www.cloudflare.com
+- name: node_121
   type: vless
   server: specialforces.asia
   port: 443
@@ -1201,182 +1295,64 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: m.zoom.us
-- name: node_113
-  type: vmess
-  server: hs.tkgcloud.cn
-  port: 55590
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0
-  alterId: '0'
-  cipher: auto
-  network: tcp
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_114
-  type: vless
-  server: 172.235.50.209
-  port: 443
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: itunes.apple.com
-- name: node_115
-  type: vless
-  server: 46.28.69.209
-  port: 443
-  uuid: f129b529-b45c-4c42-887f-9c311e157b5d
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.ubuntu.com
-- name: node_116
-  type: vless
-  server: speedtest.velaroorts.ir
-  port: 443
-  uuid: 91354a25-a7d5-4e9e-a8b1-7dcefe17d148
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: speedtest.velaroorts.ir
-- name: node_117
-  type: vless
-  server: 45.63.127.213
-  port: 443
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: itunes.apple.com
-- name: node_118
-  type: vless
-  server: 181.215.18.22
-  port: 443
-  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.ubuntu.com
-- name: node_119
-  type: vless
-  server: 191.223.39.187
-  port: 443
-  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.17173.com
-- name: node_120
-  type: vless
-  server: 107.148.1.49
-  port: 443
-  uuid: 339189b1-fb91-471d-b868-04e26d5e6906
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.17173.com
-- name: node_121
-  type: vless
-  server: 172.81.96.32
-  port: 443
-  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.17173.com
 - name: node_122
   type: vless
-  server: 89.19.49.175
+  server: 108.181.14.35
   port: 443
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
   encryption: none
-  flow: xtls-rprx-vision
+  flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: www.ubuntu.com
+  sni: www.cloudflare.com
 - name: node_123
-  type: vmess
-  server: 188.208.49.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+  type: vless
+  server: 5852aax.pl7.fernpath.top
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  encryption: none
+  flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
+  sni: 5852aax.pl7.fernpath.top
 - name: node_124
   type: vless
-  server: 137.175.6.36
+  server: 6d0d3ct.se5.h1clayd.shop
   port: 443
-  uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   encryption: none
-  flow: xtls-rprx-vision
+  flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: www.apple.com
+  sni: 6d0d3ct.se5.h1clayd.shop
 - name: node_125
   type: vless
-  server: 104.192.82.94
+  server: 19636dx.pl15.hollins.pics
   port: 443
-  uuid: 8313ab67-115b-4256-8fd4-211af22466e0
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
   encryption: none
-  flow: xtls-rprx-vision
+  flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: www.17173.com
+  sni: 19636dx.pl15.hollins.pics
 - name: node_126
   type: vless
-  server: 107.149.188.183
+  server: 9.247.54.226
   port: 443
-  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   encryption: none
-  flow: xtls-rprx-vision
+  flow: ''
   tls: true
   skip-cert-verify: true
   udp: true
-  sni: www.17173.com
+  sni: 35295cx.us8.h1clayd.click
 - name: node_127
   type: vless
-  server: 130.94.36.68
-  port: 443
-  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.ubuntu.com
-- name: node_128
-  type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-- name: node_129
-  type: vless
-  server: 38.114.120.97
+  server: 217.119.143.9
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   encryption: none
@@ -1385,115 +1361,29 @@ proxies:
   skip-cert-verify: true
   udp: true
   sni: cloudflare.com
-- name: node_130
+- name: node_128
   type: vless
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: cdn.study.golangwikito.cfd
-- name: node_131
-  type: vless
-  server: 103.27.157.212
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: de1.relaysurf.icu
-- name: node_132
-  type: vless
-  server: 193.202.11.141
+  server: 119.59.98.52
   port: 443
-  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
   encryption: none
   flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: usa68.tcpdoor.net
-- name: node_133
-  type: vless
-  server: smart-api28.maxcdn.cx
-  port: 443
-  uuid: 2407da5e-ab70-47d2-89f6-faf2fc285d00
-  encryption: none
-  flow: xtls-rprx-vision-udp443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: smart-api28.maxcdn.cx
-- name: node_134
-  type: vless
-  server: 45.88.182.244
-  port: 8443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  encryption: none
-  flow: ''
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: stream.study.golangwikito.cfd
-- name: node_135
-  type: vless
-  server: s.vnexjet.ir
-  port: 2086
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_136
-  type: vless
-  server: s.vnexjet.ir
-  port: 24109
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-  encryption: none
-  flow: ''
-  tls: false
-  skip-cert-verify: true
-  udp: true
-- name: node_137
-  type: vless
-  server: 85.90.197.220
-  port: 443
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
-  encryption: none
-  flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: true
   udp: true
   sni: www.cloudflare.com
-- name: node_138
-  type: vless
-  server: 195.133.80.217
-  port: 9443
-  uuid: 4fa99947-1d0a-4b57-a299-3295f9b4143f
-  encryption: none
-  flow: ''
+- name: node_129
+  type: vmess
+  server: hs.tkgcloud.cn
+  port: 55590
+  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+  alterId: 0
+  cipher: auto
+  network: tcp
   tls: false
   skip-cert-verify: true
   udp: true
-  sni: pl1.alif-proxy.ru
-- name: node_139
-  type: vless
-  server: 38.127.216.82
-  port: 443
-  uuid: 89900e62-0bb3-410e-991f-73001837294c
-  encryption: none
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  sni: www.ubuntu.com
-- name: node_140
+- name: node_130
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1501,7 +1391,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_141
+- name: node_131
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1509,15 +1399,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_142
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
-  udp: true
-  skip-cert-verify: true
-  sni: www.biliimg.com
-- name: node_143
+- name: node_132
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1525,7 +1407,15 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_144
+- name: node_133
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
+  udp: true
+  skip-cert-verify: true
+  sni: www.biliimg.com
+- name: node_134
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1533,7 +1423,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_145
+- name: node_135
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1541,7 +1431,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_146
+- name: node_136
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1549,7 +1439,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_147
+- name: node_137
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1557,7 +1447,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_148
+- name: node_138
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1565,7 +1455,7 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_149
+- name: node_139
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -1573,27 +1463,19 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
-- name: node_150
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
-  udp: true
-  skip-cert-verify: true
-  sni: www.biliimg.com
-- name: node_151
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
-  udp: true
-  skip-cert-verify: true
-  sni: www.biliimg.com
-- name: node_152
+- name: node_140
   type: trojan
   server: 152.175.12.244
   port: 55619
   password: 02bc16fa-86f3-4f12-8d83-132264bfd20d
+  udp: true
+  skip-cert-verify: true
+  sni: www.biliimg.com
+- name: node_141
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
   udp: true
   skip-cert-verify: true
   sni: www.biliimg.com
@@ -1745,17 +1627,6 @@ proxy-groups:
   - node_139
   - node_140
   - node_141
-  - node_142
-  - node_143
-  - node_144
-  - node_145
-  - node_146
-  - node_147
-  - node_148
-  - node_149
-  - node_150
-  - node_151
-  - node_152
 - name: 🌍 手动选择
   type: select
   proxies: *id001
